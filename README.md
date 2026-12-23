@@ -2,9 +2,13 @@
 
 A [Claude Code plugin](https://www.anthropic.com/news/claude-code-plugins) marketplace for discovering and installing Boomi development tools. This repository serves as the official registry of plugins built for the Boomi platform.
 
-> **Important:** Boomi Companion is a publicly available developer offering, not an officially supported Boomi product. It is provided as-is and is not covered by Boomi support agreements or SLAs. Boomi curates and maintains this tool on a best-effort basis — treat it as a self-service resource. Boomi reserves the right to modify or discontinue it at any time without notice.
+> **Important:** Boomi Companion is an open source offering, provided as-is and outside the scope of Boomi Support agreements and SLAs. Boomi maintains it on a best-effort basis, and Boomi may update or discontinue it at any time.
 
 This project is licensed under the BSD-2-Clause License. If you fork or modify this code, you should not use the name "Boomi" for your version.
+
+## Feedback & Issues
+
+Found a bug or have a feature idea? Email developer-offerings@boomi.com with a clear description, steps to reproduce, and any relevant error messages.
 
 ## Available Plugins
 
@@ -16,6 +20,8 @@ This project is licensed under the BSD-2-Clause License. If you fork or modify t
 | [bc-bdi](https://github.com/OfficialBoomi/bc-bdi) | Skills to operate Boomi Data Integration (formerly Rivery) |
 | [bc-agentstudio](https://github.com/OfficialBoomi/bc-agentstudio) | Skills to operate Boomi Agentstudio |
 | [bc-connectordev](https://github.com/OfficialBoomi/bc-connectordev) | Create and manage your Boomi custom connectors |
+| [bc-apim](https://github.com/OfficialBoomi/bc-apim) | Skills for Boomi API management |
+| [bc-knowledgehub](https://github.com/OfficialBoomi/bc-knowledgehub) | Skills to operate Boomi Knowledge Hub |
 
 ## Installation
 
@@ -42,10 +48,12 @@ The following underlying skills are also available as standalone packages for us
 | [boomi-bdi](https://github.com/OfficialBoomi/boomi-bdi) | Skill for operating Boomi Data Integration (formerly Rivery)|
 | [boomi-agentstudio](https://github.com/OfficialBoomi/boomi-agentstudio) | Skill for operating Boomi Agentstudio |
 | [boomi-connectordev](https://github.com/OfficialBoomi/boomi-connectordev) | Create and manage your Boomi custom connectors |
+| [boomi-api-gateway](https://github.com/OfficialBoomi/boomi-api-gateway) | Skill for managing Boomi API Gateway |
+| [boomi-api-control-plane](https://github.com/OfficialBoomi/boomi-api-control-plane) | Skill for managing Boomi API Control Plane |
+| [boomi-cloud-api-management](https://github.com/OfficialBoomi/boomi-cloud-api-management) | Skill for managing Boomi Cloud API Management |
+| [boomi-knowledgehub](https://github.com/OfficialBoomi/boomi-knowledgehub) | Skill for operating Boomi Knowledge Hub |
+
 
 ## Documentation
 
 For a full overview of Boomi Companion, including concepts, usage guidance, and additional resources, see the [Boomi Companion overview](https://developer.boomi.com/docs/BoomiCompanion/Boomi_companion_overview) on the Boomi Developer Portal.
-
-## Feedback & Issues
-Found a bug or have a feature idea? Email developer-offerings@boomi.com with a clear description, steps to reproduce, and any relevant error messages.
